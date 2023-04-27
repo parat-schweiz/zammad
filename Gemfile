@@ -100,6 +100,7 @@ end
 # authentication - provider
 gem 'doorkeeper'
 gem 'oauth2'
+gem 'omniauth-oauth2'
 
 # authentication - two factor
 gem 'rotp', require: false
