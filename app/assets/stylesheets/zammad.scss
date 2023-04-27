@@ -3876,6 +3876,22 @@ ol.tabs li {
     color: hsl(0, 0%, 46%) !important;
   }
 
+  &.auth-provider--weibo {
+    background: hsl(0, 0%, 27%);
+  }
+
+  &.auth-provider--oauth2 {
+    background: hsl(0, 0%, 27%);
+  }
+
+  &.auth-provider--saml {
+    background: hsl(0, 0%, 27%);
+  }
+
+  &.auth-provider--sso {
+    background: #454545;
+  }
+
   .provider-icon {
     width: 29px;
     height: 24px;
